@@ -3,159 +3,202 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#f4f2ec">
-    <meta name="description" content="Aness Bgd is a student developer building practical apps, tools, and experiments.">
-    <meta property="og:title" content="Aness Bgd — Developer & builder">
-    <meta property="og:description" content="A few real projects, built with curiosity.">
+    <meta name="theme-color" content="#f1f0e9">
+    <meta name="description" content="Aness Bgd is an electronics student who enjoys embedded systems, microcontrollers, and making things work.">
+    <meta property="og:title" content="Aness Bgd — Electronics student">
+    <meta property="og:description" content="Electronics first. Code because it’s fun.">
     <meta property="og:type" content="website">
-    <title>Aness Bgd — Developer &amp; builder</title>
+    <title>Aness Bgd — Electronics student</title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
 </head>
 <body>
+    <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
     <header class="site-header page-width">
-        <a class="wordmark" href="#top" aria-label="Aness Bgd, home">ANESS<span>®</span></a>
+        <a class="wordmark" href="#top" aria-label="Aness Bgd, home">ANESS<span> / E-01</span></a>
         <nav class="site-nav" aria-label="Main navigation">
-            <a href="#work">Work <span>04</span></a>
+            <a href="#bench">The bench</a>
+            <a href="#work">Work</a>
             <a href="#about">About</a>
         </nav>
-        <a class="header-cta" href="https://github.com/imanass" target="_blank" rel="noopener noreferrer">
-            GitHub <span aria-hidden="true">↗</span>
+        <a class="header-cta" href="#contact">
+            Say hi <span aria-hidden="true">↘</span>
         </a>
     </header>
 
     <main id="top">
         <section class="hero page-width" aria-labelledby="hero-title">
             <div class="hero-copy">
-                <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true"></span> STUDENT DEVELOPER · SOFTWARE &amp; SYSTEMS</p>
-                <h1 id="hero-title">Curiosity,<br>made <span>useful.</span></h1>
-                <p class="hero-intro">I’m Aness — a student developer who likes turning interesting problems into practical apps, tools, and experiments.</p>
+                <p class="eyebrow"><span class="live-dot" aria-hidden="true"></span> ELECTRONICS STUDENT · HARDWARE FIRST</p>
+                <h1 id="hero-title">I like making<br>things <span>work.</span></h1>
+                <p class="hero-intro">I’m Aness. I study electronics, and I code for fun. I like getting close to the hardware, finding out how things behave, and making an idea do something real.</p>
                 <div class="hero-actions">
-                    <a class="button button-dark" href="#work">Explore selected work <span aria-hidden="true">↓</span></a>
-                    <a class="quiet-link" href="https://github.com/imanass" target="_blank" rel="noopener noreferrer">More on GitHub <span aria-hidden="true">↗</span></a>
+                    <a class="button button-dark" href="#bench">Play with the circuit <span aria-hidden="true">↓</span></a>
+                    <a class="quiet-link" href="https://www.instagram.com/aness_bgd/" target="_blank" rel="noopener noreferrer">Say hi <span aria-hidden="true">↗</span></a>
                 </div>
-                <div class="hero-note"><span>01</span> A small collection of real things I’ve built.</div>
+                <p class="hero-footnote"><span>01</span> A student’s workbench. Still figuring things out.</p>
             </div>
-            <figure class="portrait">
-                <div class="portrait-frame">
-                    <img src="pfp.jpg" alt="Aness Bgd's GitHub profile picture" width="460" height="460">
-                    <span class="portrait-stamp" aria-hidden="true">AB</span>
-                </div>
-                <figcaption><span>ANESS BGD</span><span>@IMANASS</span></figcaption>
+            <figure class="portrait-card">
+                <img class="portrait-board" src="assets/aness-board.svg" alt="" width="560" height="640">
+                <img class="portrait-avatar" src="pfp.jpg" alt="Aness's pixel-art profile picture, framed by circuit-board details." width="460" height="460">
+                <figcaption><span>ANESS BGD</span><span>ELECTRONICS / EMBEDDED</span></figcaption>
             </figure>
-            <div class="hero-side-note" aria-hidden="true">SOFTWARE / IDEAS / ITERATION</div>
-            <a class="scroll-cue" href="#work" aria-label="Scroll to selected work"><span></span> SCROLL TO EXPLORE</a>
+            <a class="scroll-cue" href="#bench"><span class="scroll-cue-line" aria-hidden="true"></span> DOWN TO THE WORKBENCH</a>
         </section>
 
-        <section class="work-section" id="work" aria-labelledby="work-title">
+        <section class="bench-section" id="bench" aria-labelledby="bench-title">
             <div class="page-width">
                 <div class="section-topline">
-                    <p class="eyebrow">SELECTED WORK</p>
-                    <p class="section-index">A FEW THINGS, NOT EVERYTHING</p>
+                    <p class="eyebrow"><span class="section-number">01</span> A LITTLE INTERACTIVE EXPERIMENT</p>
+                    <p class="section-index">BROWSER SIMULATION / NOT CONNECTED TO HARDWARE</p>
                 </div>
-                <div class="work-heading">
-                    <h2 id="work-title">Built, tested,<br><em>put out there.</em></h2>
-                    <p>Real projects, linked to their source. Custom cover art, not pretend product screenshots.</p>
+                <div class="bench-intro">
+                    <div>
+                        <h2 id="bench-title">A tiny bit of<br><em>signal magic.</em></h2>
+                        <p>Turn the output on. Drag the dial. Watch the LED brightness, average voltage, and signal respond.</p>
+                    </div>
+                    <div class="demo-note"><span class="demo-note-mark">↳</span> It’s a small browser-made demo—not a claim about a physical build.</div>
                 </div>
 
-                <div class="project-grid">
-                    <article class="project-card project-featured">
-                        <div class="project-art art-android">
-                            <img src="assets/androidforge.svg" alt="Illustration of AndroidForge's source-to-APK build pipeline" loading="lazy" width="1200" height="780">
-                            <span class="art-caption">PROJECT 01 — ANDROID TOOLING</span>
+                <div class="bench-console" id="benchConsole">
+                    <div class="console-topbar">
+                        <div class="console-identity">
+                            <span class="console-led" id="consoleLed" aria-hidden="true"></span>
+                            <span>DESK DEMO <b>001</b></span>
                         </div>
-                        <div class="project-copy">
-                            <div class="project-meta"><span>PYTHON</span><span>GITHUB ACTIONS</span></div>
-                            <h3>AndroidForge</h3>
-                            <p>Drop in an Android source ZIP and let GitHub Actions detect the project, select a toolchain, and build an APK.</p>
-                            <a class="project-link" href="https://github.com/imanass/AndroidForge" target="_blank" rel="noopener noreferrer">Explore the repository <span aria-hidden="true">↗</span></a>
-                        </div>
-                    </article>
-
-                    <article class="project-card">
-                        <div class="project-art art-chess">
-                            <img src="assets/chess-coach.svg" alt="Illustration of a chessboard and game analysis graph" loading="lazy" width="1200" height="780">
-                            <span class="art-caption">PROJECT 02 — ANDROID APP</span>
-                        </div>
-                        <div class="project-copy">
-                            <div class="project-meta"><span>KOTLIN</span><span>STOCKFISH</span></div>
-                            <h3>AI Chess Coach</h3>
-                            <p>A chess trainer with on-device analysis, game reviews, lessons, puzzles, and a profile that tracks recurring mistakes.</p>
-                            <a class="project-link" href="https://github.com/imanass/AI-Chess-Coach." target="_blank" rel="noopener noreferrer">Explore the repository <span aria-hidden="true">↗</span></a>
-                        </div>
-                    </article>
-
-                    <article class="project-card">
-                        <div class="project-art art-calculator">
-                            <img src="assets/video-calculator.svg" alt="Illustration of the video editing cost calculator's estimate controls" loading="lazy" width="1200" height="780">
-                            <span class="art-caption">PROJECT 03 — WEB TOOL</span>
-                        </div>
-                        <div class="project-copy">
-                            <div class="project-meta"><span>HTML</span><span>CSS · JAVASCRIPT</span></div>
-                            <h3>Video Editing Cost Calculator</h3>
-                            <p>An interactive quote estimator that adjusts the editing range by project type, experience, video length, and delivery speed.</p>
-                            <div class="project-links">
-                                <a class="project-link" href="https://imanass.github.io/Video-Editor-Cost-Calculator/" target="_blank" rel="noopener noreferrer">Open the live tool <span aria-hidden="true">↗</span></a>
-                                <a class="project-link project-link-secondary" href="https://github.com/imanass/Video-Editor-Cost-Calculator" target="_blank" rel="noopener noreferrer">Source <span aria-hidden="true">↗</span></a>
+                        <span class="console-mode">PWM / 3.3V</span>
+                    </div>
+                    <div class="console-body">
+                        <div class="schematic">
+                            <div class="schematic-label">OUTPUT CIRCUIT <span>01 — 03</span></div>
+                            <svg class="circuit-svg" viewBox="0 0 760 320" role="img" aria-labelledby="circuitTitle circuitDescription">
+                                <title id="circuitTitle">Simulated microcontroller LED circuit</title>
+                                <desc id="circuitDescription">A simulated PWM output drives a resistor and LED before returning to ground.</desc>
+                                <path class="circuit-trace trace-main" d="M410 159H493M585 159H666V244H350V224"/>
+                                <path class="circuit-current" id="currentTrace" d="M410 159H493M585 159H666V244H350V224"/>
+                                <rect class="chip-body" x="223" y="95" width="187" height="129" rx="8"/>
+                                <rect class="chip-inset" x="238" y="110" width="157" height="99" rx="4"/>
+                                <text class="chip-overline" x="316" y="139" text-anchor="middle">MICROCONTROLLER</text>
+                                <text class="chip-label" x="316" y="170" text-anchor="middle">PWM OUT</text>
+                                <text class="chip-pin" x="428" y="163">D5</text>
+                                <text class="chip-pin" x="350" y="216" text-anchor="middle">GND</text>
+                                <path class="pin-line" d="M410 151h15M350 224v20"/>
+                                <path class="resistor" d="m493 159 10-13 12 26 12-26 12 26 12-26 11 13"/>
+                                <text class="component-note" x="528" y="121" text-anchor="middle">220Ω</text>
+                                <path class="led-stem" d="M585 159h12M609 159h16M625 159v31"/>
+                                <path class="led-shape" d="M597 137 620 159 597 181v-44Z"/>
+                                <path class="led-glow" d="M635 132l15-15M643 151l20-4M632 126l-3-18"/>
+                                <circle class="test-point" cx="666" cy="159" r="6"/>
+                                <text class="wire-label" x="643" y="136">LED</text>
+                                <path class="ground-symbol" d="M338 267h24m-20 7h16m-12 7h8"/>
+                                <text class="wire-label" x="350" y="304" text-anchor="middle">GND</text>
+                            </svg>
+                            <div class="scope-panel">
+                                <div class="scope-heading"><span>OUTPUT SIGNAL</span><output id="scopeDuty">68% DUTY</output></div>
+                                <svg class="scope-svg" viewBox="0 0 480 96" role="img" aria-label="Live pulse-width modulation waveform">
+                                    <path class="scope-grid" d="M0 24H480M0 48H480M0 72H480M60 0V96M120 0V96M180 0V96M240 0V96M300 0V96M360 0V96M420 0V96"/>
+                                    <path class="scope-wave" id="scopeWave" d="M0 76H25V20H110V76H145V20H230V76H265V20H350V76H385V20H470"/>
+                                    <path class="scope-baseline" d="M0 76H480"/>
+                                </svg>
                             </div>
                         </div>
-                    </article>
 
-                    <article class="project-card">
-                        <div class="project-art art-telegram">
-                            <img src="assets/telegram-spike.svg" alt="Illustration of a Telegram Mini App connecting to a serverless webhook" loading="lazy" width="1200" height="780">
-                            <span class="art-caption">PROJECT 04 — PROTOTYPE</span>
+                        <div class="console-controls">
+                            <div class="control-heading">
+                                <span>BENCH CONTROLS</span>
+                                <span class="control-state" id="controlState">OUTPUT ON</span>
+                            </div>
+                            <div class="led-control-row">
+                                <div>
+                                    <h3>LED output</h3>
+                                    <p>Toggle the simulated pin.</p>
+                                </div>
+                                <button class="toggle-switch" id="ledToggle" type="button" aria-label="Turn simulated LED off" aria-pressed="true">
+                                    <span></span>
+                                </button>
+                            </div>
+                            <label class="slider-label" for="dutySlider">
+                                <span>PWM DUTY CYCLE</span>
+                                <output id="dutyValue" for="dutySlider">68%</output>
+                            </label>
+                            <input id="dutySlider" type="range" min="0" max="100" step="1" value="68" aria-describedby="voltageHint">
+                            <div class="slider-scale"><span>0%</span><span>50%</span><span>100%</span></div>
+                            <div class="voltage-readout">
+                                <span>AVERAGE OUTPUT <small id="voltageHint">DUTY × 3.3V</small></span>
+                                <output id="voltageValue" aria-live="polite">2.24 V</output>
+                            </div>
+                            <p class="simulation-note"><span aria-hidden="true">✳</span> Simulated values for learning. Real circuits need the right resistor and wiring.</p>
                         </div>
-                        <div class="project-copy">
-                            <div class="project-meta"><span>JAVASCRIPT</span><span>VERCEL</span></div>
-                            <h3>Telegram Mini App spike</h3>
-                            <p>A small serverless prototype connecting a Telegram bot webhook with a companion Mini App.</p>
-                            <a class="project-link" href="https://github.com/imanass/telegram-mini-app-spike" target="_blank" rel="noopener noreferrer">Explore the repository <span aria-hidden="true">↗</span></a>
-                        </div>
-                    </article>
-                </div>
-                <div class="work-footer">
-                    <span>MORE PROJECTS &amp; EXPERIMENTS</span>
-                    <a href="https://github.com/imanass" target="_blank" rel="noopener noreferrer">Browse all repositories <span aria-hidden="true">↗</span></a>
+                    </div>
+                    <div class="console-foot"><span>MADE FOR CURIOSITY</span><span>NO CIRCUIT BOARD REQUIRED</span></div>
                 </div>
             </div>
         </section>
 
-        <section class="about-section page-width" id="about" aria-labelledby="about-title">
-            <div class="about-label">
-                <p class="eyebrow">A LITTLE ABOUT ME</p>
-                <span class="about-mark" aria-hidden="true">✳</span>
+        <section class="work-section page-width" id="work" aria-labelledby="work-title">
+            <div class="section-topline">
+                <p class="eyebrow"><span class="section-number">02</span> A HOBBY PROJECT</p>
+                <p class="section-index">ONE I’M PROUD TO SHOW</p>
             </div>
-            <div class="about-content">
-                <h2 id="about-title">I like making<br><em>useful things.</em></h2>
-                <div class="about-detail">
-                    <p>I’m a student exploring software, Android, and the systems behind the tools we use. I learn by building, testing, and sharing projects in public.</p>
-                    <div class="tool-list" aria-label="Technologies used in my projects">
-                        <span>Kotlin</span><span>Python</span><span>JavaScript</span><span>HTML &amp; CSS</span><span>GitHub Actions</span><span>Linux</span>
+            <div class="work-heading">
+                <h2 id="work-title">A little build<br><em>outside the lab.</em></h2>
+                <p>Electronics is what I study. Sometimes I make things with code just because I can.</p>
+            </div>
+            <article class="project-card reveal">
+                <a class="project-image" href="https://imanass.github.io/Video-Editor-Cost-Calculator/" target="_blank" rel="noopener noreferrer" aria-label="Open the Video Editing Cost Calculator">
+                    <img src="assets/video-cost-calculator.png" alt="Screenshot of the working Video Editing Cost Calculator: project options, video length, and a live quote." loading="lazy" width="1280" height="920">
+                    <span class="image-open" aria-hidden="true">OPEN LIVE TOOL ↗</span>
+                </a>
+                <div class="project-details">
+                    <div class="project-meta"><span>01 / SIDE PROJECT</span><span>HTML · CSS · JAVASCRIPT</span></div>
+                    <h3>Video Editing<br>Cost Calculator</h3>
+                    <p>A small web tool for exploring video editing costs. It’s a hobby project—not my field of study, just something I enjoyed building.</p>
+                    <div class="project-actions">
+                        <a class="button button-light" href="https://imanass.github.io/Video-Editor-Cost-Calculator/" target="_blank" rel="noopener noreferrer">Try the live tool <span aria-hidden="true">↗</span></a>
+                        <a class="project-source" href="https://github.com/imanass/Video-Editor-Cost-Calculator" target="_blank" rel="noopener noreferrer">See the source <span aria-hidden="true">↗</span></a>
                     </div>
                 </div>
+            </article>
+        </section>
+
+        <section class="about-section" id="about" aria-labelledby="about-title">
+            <div class="about-inner page-width">
+                <div class="about-topline">
+                    <p class="eyebrow"><span class="section-number">03</span> A LITTLE ABOUT ME</p>
+                    <span class="about-star" aria-hidden="true">✳</span>
+                </div>
+                <div class="about-content">
+                    <h2 id="about-title">Electronics<br>is the <em>main thing.</em></h2>
+                    <div class="about-detail">
+                        <p>I’m a student learning how circuits and components work together. Embedded systems and microcontrollers are where my curiosity keeps taking me. Coding is a hobby that lets me bring those ideas to life.</p>
+                        <div class="interest-tags" aria-label="Areas I am interested in">
+                            <span>Electronics</span><span>Microcontrollers</span><span>Embedded systems</span><span>Learning by building</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-caption"><span>STUDENT, NOT A STARTUP.</span><span>HOBBY CODER, ALWAYS LEARNING.</span></div>
             </div>
         </section>
 
         <section class="contact-section" id="contact" aria-labelledby="contact-title">
             <div class="contact-inner page-width">
-                <p class="eyebrow">HAVE A GOOD QUESTION OR AN IDEA?</p>
+                <p class="eyebrow">SAY HI / SHARE A CIRCUIT / TALK SHOP</p>
                 <div class="contact-row">
-                    <h2 id="contact-title">Let’s build<br><em>something useful.</em></h2>
+                    <h2 id="contact-title">Let’s talk<br><em>things that work.</em></h2>
                     <div class="contact-actions">
-                        <a class="button button-lime" href="https://github.com/imanass" target="_blank" rel="noopener noreferrer">Find me on GitHub <span aria-hidden="true">↗</span></a>
-                        <a class="contact-social" href="https://www.instagram.com/aness_bgd/" target="_blank" rel="noopener noreferrer">Instagram <span aria-hidden="true">↗</span></a>
+                        <a class="button button-dark" href="https://www.instagram.com/aness_bgd/" target="_blank" rel="noopener noreferrer">Say hi on Instagram <span aria-hidden="true">↗</span></a>
                     </div>
                 </div>
-                <span class="contact-scribble" aria-hidden="true">✳</span>
+                <span class="contact-scribble" aria-hidden="true">∿</span>
             </div>
         </section>
     </main>
 
     <footer class="site-footer page-width">
-        <a class="wordmark" href="#top" aria-label="Back to top">ANESS<span>®</span></a>
-        <p>Made with curiosity, by Aness Bgd.</p>
-        <a href="https://github.com/imanass" target="_blank" rel="noopener noreferrer">@imanass <span aria-hidden="true">↗</span></a>
+        <a class="wordmark" href="#top" aria-label="Back to top">ANESS<span> / E-01</span></a>
+        <p>Electronics student. Hobby coder. Work in progress.</p>
+        <a href="https://www.instagram.com/aness_bgd/" target="_blank" rel="noopener noreferrer">@aness_bgd <span aria-hidden="true">↗</span></a>
     </footer>
 </body>
 </html>
