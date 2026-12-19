@@ -27,8 +27,10 @@
         <a class="wordmark" href="#top" aria-label="Aness Bgd, home">ANESS<span> / E-01</span></a>
         <nav class="site-nav" aria-label="Main navigation">
             <a href="#bench">The bench</a>
+            <a href="#build">Build plan</a>
             <a href="#work">Work</a>
             <a href="#about">About</a>
+            <a href="https://github.com/imanass" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
         </nav>
         <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark theme" aria-pressed="false" title="Switch to dark theme">
             <span id="themeIcon" aria-hidden="true">◐</span>
@@ -147,9 +149,45 @@
             </div>
         </section>
 
+        <section class="build-section page-width" id="build" aria-labelledby="build-title">
+            <div class="section-topline">
+                <p class="eyebrow"><span class="section-number">02</span> FIRST LOW-VOLTAGE HARDWARE PLAN</p>
+                <p class="section-index">REFERENCE BUILD / NOT YET BUILT</p>
+            </div>
+            <div class="build-heading">
+                <div>
+                    <h2 id="build-title">A first LED<br><em>on the breadboard.</em></h2>
+                    <p>A small, honest starting point: one red LED, one resistor, and a 5V USB supply. This is a build plan and schematic—not a photo or claim that I’ve wired it up yet.</p>
+                </div>
+                <span class="build-status"><span aria-hidden="true"></span> PLAN / 01</span>
+            </div>
+            <div class="build-card">
+                <figure class="build-schematic">
+                    <img src="assets/first-led-schematic.svg" alt="Proposed low-voltage circuit: a 5V USB supply connects in series through a 330 ohm resistor and red LED to ground." width="760" height="420">
+                    <figcaption>PROPOSED SERIES CIRCUIT / NO PHYSICAL BUILD PHOTO</figcaption>
+                </figure>
+                <div class="build-notes">
+                    <div class="build-note-block">
+                        <h3>Parts on the bench</h3>
+                        <ul>
+                            <li>5V USB power bank or regulated USB supply</li>
+                            <li>Solderless breadboard and jumper wires</li>
+                            <li>1 red LED and 1 × 330Ω resistor (¼W)</li>
+                        </ul>
+                    </div>
+                    <div class="build-note-block">
+                        <h3>What I want to learn</h3>
+                        <p>With a typical 2V LED, the resistor drops about 3V. At 330Ω that is roughly 9mA—bright enough to see, with comfortable margin for a basic indicator LED.</p>
+                        <p class="build-caution">Wire with power disconnected. Check the actual LED datasheet, polarity, and resistor power rating before connecting USB power.</p>
+                    </div>
+                    <div class="build-plan-meta"><span>STATUS</span><strong>PLANNED · PHOTO TO ADD AFTER TESTING</strong></div>
+                </div>
+            </div>
+        </section>
+
         <section class="work-section page-width" id="work" aria-labelledby="work-title">
             <div class="section-topline">
-                <p class="eyebrow"><span class="section-number">02</span> THINGS I’VE MADE</p>
+                <p class="eyebrow"><span class="section-number">03</span> THINGS I’VE MADE</p>
                 <p class="section-index">STUDY TOOL / SIDE PROJECT</p>
             </div>
             <div class="work-heading">
@@ -165,6 +203,9 @@
                     <div class="project-meta"><span>01 / ELECTRONICS STUDY TOOL</span><span>HTML · CSS · JAVASCRIPT</span></div>
                     <h3>Circuit<br>Bench</h3>
                     <p>A browser-based study tool for LED resistor choices, voltage dividers and PWM. It’s educational math, not a simulator or physical build.</p>
+                    <ul class="project-takeaways">
+                        <li><strong>Takeaway</strong> Rounding up to an E12 resistor across decade boundaries made me test the edge cases—not just the easy values.</li>
+                    </ul>
                     <div class="project-actions">
                         <a class="button button-light" href="circuit-bench/">Explore the bench <span aria-hidden="true">↗</span></a>
                         <a class="project-source" href="https://github.com/imanass/Circuit-Bench" target="_blank" rel="noopener noreferrer">See the source <span aria-hidden="true">↗</span></a>
@@ -180,6 +221,9 @@
                     <div class="project-meta"><span>02 / SIDE PROJECT</span><span>HTML · CSS · JAVASCRIPT</span></div>
                     <h3>Video Editing<br>Cost Calculator</h3>
                     <p>A small web tool for exploring video editing costs. It’s a hobby project—not my field of study, just something I enjoyed building.</p>
+                    <ul class="project-takeaways">
+                        <li><strong>Takeaway</strong> Keeping the estimate, breakdown, and email draft in sync taught me to treat calculations and interface state as one thing.</li>
+                    </ul>
                     <div class="project-actions">
                         <a class="button button-light" href="https://imanass.github.io/Video-Editor-Cost-Calculator/" target="_blank" rel="noopener noreferrer">Try the live tool <span aria-hidden="true">↗</span></a>
                         <a class="project-source" href="https://github.com/imanass/Video-Editor-Cost-Calculator" target="_blank" rel="noopener noreferrer">See the source <span aria-hidden="true">↗</span></a>
@@ -191,7 +235,7 @@
         <section class="about-section" id="about" aria-labelledby="about-title">
             <div class="about-inner page-width">
                 <div class="about-topline">
-                    <p class="eyebrow"><span class="section-number">03</span> A LITTLE ABOUT ME</p>
+                    <p class="eyebrow"><span class="section-number">04</span> A LITTLE ABOUT ME</p>
                     <span class="about-star" aria-hidden="true">✳</span>
                 </div>
                 <div class="about-content">
@@ -214,6 +258,7 @@
                     <h2 id="contact-title">Let’s talk<br><em>things that work.</em></h2>
                     <div class="contact-actions">
                         <a class="button button-dark" href="https://www.instagram.com/aness_bgd/" target="_blank" rel="noopener noreferrer">Say hi on Instagram <span aria-hidden="true">↗</span></a>
+                        <a class="contact-social" href="https://github.com/imanass" target="_blank" rel="noopener noreferrer">Or find me on GitHub <span aria-hidden="true">↗</span></a>
                     </div>
                 </div>
                 <span class="contact-scribble" aria-hidden="true">∿</span>
@@ -224,7 +269,10 @@
     <footer class="site-footer page-width">
         <a class="wordmark" href="#top" aria-label="Back to top">ANESS<span> / E-01</span></a>
         <p>Electronics student. Hobby coder. Work in progress.</p>
-        <a href="https://www.instagram.com/aness_bgd/" target="_blank" rel="noopener noreferrer">@aness_bgd <span aria-hidden="true">↗</span></a>
+        <div class="footer-links">
+            <a href="https://github.com/imanass" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://www.instagram.com/aness_bgd/" target="_blank" rel="noopener noreferrer">@aness_bgd <span aria-hidden="true">↗</span></a>
+        </div>
     </footer>
 </body>
 </html>

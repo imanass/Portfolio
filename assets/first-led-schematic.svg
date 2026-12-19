@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" role="img" aria-labelledby="title description">
+  <title id="title">Proposed 5 volt LED breadboard build</title>
+  <desc id="description">A clearly labeled reference schematic shows a 5 volt USB supply connected in series through a 330 ohm quarter watt resistor and red LED to ground. It is a plan, not a photograph of a completed build.</desc>
+  <rect width="760" height="420" fill="#19221e"/>
+  <path d="M25 67h710M25 348h710" stroke="#39483e"/>
+  <text x="34" y="39" fill="#b6ef67" font-family="monospace" font-size="11" letter-spacing="1.5">REFERENCE BUILD / LOW VOLTAGE</text>
+  <text x="726" y="39" fill="#aab4a6" font-family="monospace" font-size="10" text-anchor="end">NOT YET BUILT</text>
+  <path d="M97 168h102m168 0h103m70 0h124v99H97V190" fill="none" stroke="#a4b39b" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+  <circle cx="97" cy="168" r="31" fill="#26352c" stroke="#b6d790" stroke-width="3"/>
+  <path d="M89 155v26m-9-13h18m18-13v26" fill="none" stroke="#b6d790" stroke-linecap="round" stroke-width="3"/>
+  <text x="97" y="118" fill="#edf0e7" font-family="monospace" font-size="13" text-anchor="middle">5V USB</text>
+  <path d="m199 168 17-17 18 34 18-34 18 34 18-34 18 34 17-17" fill="none" stroke="#d99a62" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+  <text x="266" y="122" fill="#d99a62" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle">330Ω / ¼W</text>
+  <path d="M468 168h19m35 0h18m0 0v18" fill="none" stroke="#a4b39b" stroke-linecap="round" stroke-width="4"/>
+  <path d="m487 134 34 34-34 34v-68Z" fill="#7b4743" stroke="#e2b0a7" stroke-width="3"/>
+  <path d="m536 136 16-16m-7 32 22-4m-21 21 16 16" fill="none" stroke="#ef9a78" stroke-linecap="round" stroke-width="3"/>
+  <text x="503" y="232" fill="#efb4a1" font-family="monospace" font-size="12" text-anchor="middle">RED LED</text>
+  <text x="503" y="253" fill="#aab4a6" font-family="monospace" font-size="10" text-anchor="middle">ANODE →</text>
+  <text x="503" y="292" fill="#aab4a6" font-family="monospace" font-size="10" text-anchor="middle">← CATHODE</text>
+  <path d="M83 267v27m-23 0h46m-16 10h32m-24 10h16" fill="none" stroke="#b6d790" stroke-linecap="round" stroke-width="3"/>
+  <text x="97" y="338" fill="#aab4a6" font-family="monospace" font-size="11" text-anchor="middle">GND</text>
+  <text x="34" y="382" fill="#929f8e" font-family="monospace" font-size="10" letter-spacing="1">5V — 330Ω — LED — GND</text>
+  <text x="726" y="382" fill="#929f8e" font-family="monospace" font-size="10" text-anchor="end">ILLUSTRATIVE SCHEMATIC / NOT A BUILD PHOTO</text>
+</svg>
