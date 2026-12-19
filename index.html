@@ -1,144 +1,121 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aness Bgd | The Electric Coder</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f4ef">
+    <meta name="description" content="Aness Bgd builds projects at the intersection of electronics and software.">
+    <title>Aness Bgd — Hardware &amp; Software</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="secure_style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;800;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
-    <meta name="description" content="Portfolio of Aness Bgd - Student of Electricity & Code">
 </head>
-<body oncontextmenu="return false;">
-    <canvas id="bg-canvas"></canvas>
-    <div class="cursor-dot"></div>
-    <div class="cursor-outline"></div>
+<body>
+    <header class="site-header">
+        <a class="wordmark" href="#top" aria-label="Aness Bgd, home">AB<span>.</span></a>
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="#work">Work</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <a class="header-link" href="https://github.com/imanass" target="_blank" rel="noreferrer">
+            GitHub <span aria-hidden="true">↗</span>
+        </a>
+    </header>
 
-    <nav>
-        <div class="logo">ANESS BGD</div>
-        <div class="nav-status"><span class="pulse"></span> ONLINE</div>
-    </nav>
-
-    <main>
-        <!-- HERO -->
-        <section class="hero-section">
-            <div class="hero-content">
-                <div class="hero-tag">// STUDENT OF ELECTRICITY & CODE</div>
-                <h1 class="hero-title">
-                    <div>WIRING</div>
-                    <div class="electric-text">DIGITAL</div>
-                    <div>SYSTEMS</div>
-                </h1>
-                <p class="hero-subtitle">
-                    Fusing electrical engineering principles with modern software development. 
-                    I build circuits, systems, and interfaces that bridge the physical and digital worlds.
-                </p>
+    <main id="top">
+        <section class="hero page-width" aria-labelledby="hero-title">
+            <div class="hero-copy">
+                <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> STUDENT · ELECTRONICS &amp; SOFTWARE</p>
+                <h1 id="hero-title">Code for the <span>real world.</span></h1>
+                <p class="hero-intro">I’m Aness Bgd. I build with code, circuits, and curiosity — from connected home projects to small systems that make everyday tech more useful.</p>
+                <div class="hero-actions">
+                    <a class="button button-dark" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
+                    <a class="text-link" href="https://github.com/imanass" target="_blank" rel="noreferrer">Find me on GitHub <span aria-hidden="true">↗</span></a>
+                </div>
             </div>
-            <div class="hero-visual">
-                <div class="pfp-container">
-                    <div class="pfp-aura"></div>
-                    <img src="pfp.png" alt="Aness Bgd" class="pfp-img">
+            <figure class="profile-card">
+                <img class="profile-photo" src="pfp.jpg" alt="Aness Bgd's GitHub profile picture" width="460" height="460">
+                <figcaption><span>ANESS BGD</span><span>@IMANASS</span></figcaption>
+                <span class="profile-index" aria-hidden="true">01</span>
+            </figure>
+            <a class="scroll-cue" href="#work"><span aria-hidden="true">↓</span> SCROLL TO EXPLORE</a>
+        </section>
+
+        <section class="work-section page-width" id="work" aria-labelledby="work-title">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">SELECTED BUILDS</p>
+                    <h2 id="work-title">Things I’ve made<span>.</span></h2>
+                </div>
+                <p class="section-note">A mix of hardware, automation, and tinkering.</p>
+            </div>
+            <div class="project-grid">
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="project assest/ESP32 SMART HOME.png" alt="ESP32 smart home project" loading="lazy" width="900" height="600">
+                    </div>
+                    <div class="project-meta"><span>01 / IOT &amp; HARDWARE</span><span>C++ · JavaScript</span></div>
+                    <h3>ESP32 smart home</h3>
+                    <p>A connected hub for home lighting and climate control, built around an ESP32 and a web interface.</p>
+                </article>
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="project assest/TELEGRAM SYSTEM BOT.png" alt="Telegram system bot project" loading="lazy" width="900" height="600">
+                    </div>
+                    <div class="project-meta"><span>02 / AUTOMATION</span><span>Node.js · Linux</span></div>
+                    <h3>Telegram system bot</h3>
+                    <p>A small automation project for server monitoring and sending alerts through Telegram.</p>
+                </article>
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="project assest/ARDUINO ROVER.png" alt="Arduino rover project" loading="lazy" width="900" height="600">
+                    </div>
+                    <div class="project-meta"><span>03 / ROBOTICS</span><span>Embedded C · Sensors</span></div>
+                    <h3>Arduino rover</h3>
+                    <p>An autonomous rover that uses ultrasonic sensing to detect and avoid obstacles.</p>
+                </article>
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="project assest/RASPBERRY PI SERVER.png" alt="Raspberry Pi home server project" loading="lazy" width="900" height="600">
+                    </div>
+                    <div class="project-meta"><span>04 / SYSTEMS</span><span>Linux · Bash</span></div>
+                    <h3>Raspberry Pi server</h3>
+                    <p>A customized Linux home server for media and file storage, running on a Raspberry Pi.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="about-section" id="about" aria-labelledby="about-title">
+            <div class="about-inner page-width">
+                <p class="eyebrow">A LITTLE ABOUT ME</p>
+                <div class="about-copy">
+                    <h2 id="about-title">Curious by nature.<br>Practical by design.</h2>
+                    <div>
+                        <p>I’m a student learning how hardware and software can work better together. I enjoy taking an idea from a breadboard or terminal and turning it into something useful.</p>
+                        <div class="tool-list" aria-label="Tools and technologies">
+                            <span>Arduino</span><span>ESP32</span><span>Raspberry Pi</span><span>Linux</span><span>JavaScript</span><span>Git</span>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
 
-        <!-- TOOLS MARQUEE -->
-        <section class="skills-section">
-            <div class="marquee-container">
-                <span class="skill-item" data-brand="linux">LINUX</span>
-                <span class="skill-item" data-brand="git">GIT</span>
-                <span class="skill-item" data-brand="github">GITHUB</span>
-                <span class="skill-item" data-brand="vscode">VS CODE</span>
-                <span class="skill-item" data-brand="html">HTML5</span>
-                <span class="skill-item" data-brand="css">CSS3</span>
-                <span class="skill-item" data-brand="js">JS</span>
-                <span class="skill-item" data-brand="esp32">ESP32</span>
-                <span class="skill-item" data-brand="arduino">ARDUINO</span>
-                <span class="skill-item" data-brand="telegram">TELEGRAM</span>
-            </div>
-        </section>
-
-        <!-- PROJECTS -->
-        <section class="projects-section" id="projects">
-            <div class="projects-wrapper">
-                
-                <!-- ESP32: Fire Orange -->
-                <div class="project-card" style="--project-color: #ff5500;">
-                    <img src="project assest/ESP32 SMART HOME.png" class="project-visual-img">
-                    <div class="project-info">
-                        <span class="tag">IOT / HARDWARE</span>
-                        <h2 class="project-title">ESP32 SMART HOME</h2>
-                        <p>Centralized IoT hub for lighting and climate control via WebSockets.</p>
-                        <div class="project-tags">
-                            <span class="mini-tag">C++</span>
-                            <span class="mini-tag">JavaScript</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Telegram: App Blue -->
-                <div class="project-card" style="--project-color: #24A1DE;">
-                    <img src="project assest/TELEGRAM SYSTEM BOT.png" class="project-visual-img">
-                    <div class="project-info">
-                        <span class="tag">AUTOMATION</span>
-                        <h2 class="project-title">TELEGRAM BOT</h2>
-                        <p>Automated server monitoring and alert system integrated with Telegram API.</p>
-                        <div class="project-tags">
-                            <span class="mini-tag">Node.js</span>
-                            <span class="mini-tag">Linux</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Arduino: Teal/Green -->
-                <div class="project-card" style="--project-color: #00979D;">
-                    <img src="project assest/ARDUINO ROVER.png" class="project-visual-img">
-                    <div class="project-info">
-                        <span class="tag">ROBOTICS</span>
-                        <h2 class="project-title">ARDUINO ROVER</h2>
-                        <p>Obstacle-avoiding autonomous vehicle with ultrasonic sensory integration.</p>
-                        <div class="project-tags">
-                            <span class="mini-tag">Embedded C</span>
-                            <span class="mini-tag">Sensors</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Raspberry Pi: Berry Red -->
-                <div class="project-card" style="--project-color: #C51A4A;">
-                    <img src="project assest/RASPBERRY PI SERVER.png" class="project-visual-img">
-                    <div class="project-info">
-                        <span class="tag">SYSTEMS</span>
-                        <h2 class="project-title">RPI SERVER</h2>
-                        <p>Customized Linux-based home media and file server configuration.</p>
-                        <div class="project-tags">
-                            <span class="mini-tag">Linux</span>
-                            <span class="mini-tag">Bash</span>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- CONTACT -->
-        <section class="contact-section">
-            <div class="contact-wrapper">
-                <span class="hero-tag">GET IN TOUCH</span>
-                <h2>READY TO <span class="electric-text">CONNECT?</span></h2>
-                <a href="mailto:aness@example.com" class="contact-btn">INITIALIZE SIGNAL</a>
-                <div class="social-links">
-                    <a href="https://github.com/imanass">GITHUB</a>
-                    <a href="#">LINKEDIN</a>
-                    <a href="https://www.instagram.com/aness_bgd/">INSTAGRAM</a>
+        <section class="contact-section page-width" id="contact" aria-labelledby="contact-title">
+            <p class="eyebrow">HAVE A PROJECT IN MIND?</p>
+            <div class="contact-row">
+                <h2 id="contact-title">Let’s make<br>something useful.</h2>
+                <div class="contact-actions">
+                    <a class="button button-light" href="https://github.com/imanass" target="_blank" rel="noreferrer">Say hello on GitHub <span aria-hidden="true">↗</span></a>
+                    <a class="social-link" href="https://www.instagram.com/aness_bgd/" target="_blank" rel="noreferrer">Instagram <span aria-hidden="true">↗</span></a>
                 </div>
             </div>
         </section>
     </main>
 
-    <script src="secure_cinematic.js"></script>
+    <footer class="site-footer page-width">
+        <a class="wordmark" href="#top" aria-label="Back to top">AB<span>.</span></a>
+        <p>Portfolio of Aness Bgd.</p>
+        <a href="https://github.com/imanass" target="_blank" rel="noreferrer">@imanass <span aria-hidden="true">↗</span></a>
+    </footer>
 </body>
 </html>
