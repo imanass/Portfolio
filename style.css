@@ -111,6 +111,26 @@ input:focus-visible {
     text-decoration: none;
 }
 
+.theme-toggle {
+    display: inline-grid;
+    width: 36px;
+    height: 36px;
+    flex: 0 0 auto;
+    place-items: center;
+    margin-left: 18px;
+    border: 1px solid var(--line);
+    background: transparent;
+    color: var(--ink);
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
+}
+
+.theme-toggle:hover {
+    border-color: var(--green-dark);
+    background: var(--paper-deep);
+}
+
 .site-nav a {
     color: #596156;
     transition: color 160ms ease;
@@ -900,6 +920,10 @@ input:focus-visible {
     background: #e7e6dc;
 }
 
+.project-card + .project-card {
+    margin-top: 20px;
+}
+
 .project-image {
     position: relative;
     display: block;
@@ -1414,6 +1438,12 @@ input:focus-visible {
         font-size: 0.6rem;
     }
 
+    .theme-toggle {
+        width: 30px;
+        height: 30px;
+        margin-left: 0;
+    }
+
     .header-cta {
         padding: 7px;
     }
@@ -1428,4 +1458,128 @@ input:focus-visible {
         animation-iteration-count: 1 !important;
         transition-duration: 0.01ms !important;
     }
+}
+
+:root[data-theme="dark"] {
+    color-scheme: dark;
+    --paper: #111713;
+    --paper-deep: #1b251e;
+    --ink: #edf0e7;
+    --muted: #aab4a6;
+    --line: #364438;
+    --green: #b6ef67;
+    --green-dark: #b6d790;
+    --board: #0c130f;
+    --board-soft: #17211a;
+}
+
+:root[data-theme="dark"] .site-header {
+    border-color: var(--line);
+}
+
+:root[data-theme="dark"] .wordmark span,
+:root[data-theme="dark"] .site-nav a,
+:root[data-theme="dark"] .hero-intro,
+:root[data-theme="dark"] .quiet-link,
+:root[data-theme="dark"] .hero-footnote,
+:root[data-theme="dark"] .portrait-card figcaption,
+:root[data-theme="dark"] .scroll-cue,
+:root[data-theme="dark"] .work-section .eyebrow,
+:root[data-theme="dark"] .work-section .section-index,
+:root[data-theme="dark"] .work-heading > p,
+:root[data-theme="dark"] .project-meta,
+:root[data-theme="dark"] .project-details > p,
+:root[data-theme="dark"] .project-source,
+:root[data-theme="dark"] .about-topline .eyebrow,
+:root[data-theme="dark"] .about-detail > p,
+:root[data-theme="dark"] .interest-tags span,
+:root[data-theme="dark"] .about-caption,
+:root[data-theme="dark"] .site-footer p {
+    color: #aab4a6;
+}
+
+:root[data-theme="dark"] .hero-footnote span {
+    color: var(--green);
+}
+
+:root[data-theme="dark"] .header-cta,
+:root[data-theme="dark"] .theme-toggle {
+    border-color: #506052;
+    color: var(--ink);
+}
+
+:root[data-theme="dark"] .header-cta:hover,
+:root[data-theme="dark"] .theme-toggle:hover {
+    border-color: var(--green);
+    background: var(--board-soft);
+    color: var(--green);
+}
+
+:root[data-theme="dark"] .button-dark,
+:root[data-theme="dark"] .button-light {
+    background: var(--green);
+    color: #17211a;
+}
+
+:root[data-theme="dark"] .button-dark:hover,
+:root[data-theme="dark"] .button-light:hover {
+    background: #d0f29e;
+}
+
+:root[data-theme="dark"] .portrait-card::before,
+:root[data-theme="dark"] .portrait-card .portrait-board {
+    border-color: #506052;
+}
+
+:root[data-theme="dark"] .work-section .section-topline,
+:root[data-theme="dark"] .about-topline,
+:root[data-theme="dark"] .about-caption {
+    border-color: var(--line);
+}
+
+:root[data-theme="dark"] .project-card {
+    border-color: var(--line);
+    background: var(--paper-deep);
+}
+
+:root[data-theme="dark"] .project-image {
+    background: #151d17;
+}
+
+:root[data-theme="dark"] .project-image::after {
+    border-color: rgba(237, 240, 231, 0.08);
+}
+
+:root[data-theme="dark"] .project-details {
+    border-color: var(--line);
+}
+
+:root[data-theme="dark"] .about-section {
+    background: var(--paper-deep);
+}
+
+:root[data-theme="dark"] .interest-tags span {
+    border-color: #506052;
+}
+
+:root[data-theme="dark"] .about-star {
+    color: var(--green);
+}
+
+:root[data-theme="dark"] .contact-section {
+    background: #1b2a1e;
+}
+
+:root[data-theme="dark"] .contact-section .eyebrow,
+:root[data-theme="dark"] .contact-row h2 em,
+:root[data-theme="dark"] .contact-social {
+    color: var(--green);
+}
+
+:root[data-theme="dark"] .contact-scribble {
+    color: rgba(182, 239, 103, 0.06);
+}
+
+:root[data-theme="dark"] .scroll-cue-line {
+    background: #364438;
 }

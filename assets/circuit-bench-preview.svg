@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" role="img" aria-labelledby="title description">
+  <title id="title">Circuit Bench preview</title>
+  <desc id="description">An illustration of the Circuit Bench interface showing an LED resistor estimate and a simple circuit diagram.</desc>
+  <rect width="760" height="540" fill="#f1f0e9"/>
+  <rect x="34" y="28" width="692" height="46" fill="#19221e"/>
+  <path d="M53 51h11l5 8h13m-13-8-5 8H53" fill="none" stroke="#b6ef67" stroke-linecap="round" stroke-width="2"/>
+  <text x="94" y="56" fill="#edf0e7" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1">CIRCUIT BENCH</text>
+  <text x="617" y="56" fill="#aab4a6" font-family="monospace" font-size="9" letter-spacing="1">BROWSER STUDY TOOL</text>
+  <text x="42" y="108" fill="#4a7045" font-family="monospace" font-size="9" letter-spacing="1">01 / PICK A STARTING POINT</text>
+  <text x="42" y="142" fill="#1b2721" font-family="Arial,sans-serif" font-size="25" font-weight="700">On the bench</text>
+  <text x="43" y="165" fill="#657066" font-family="Arial,sans-serif" font-size="11">Change a value. The numbers and diagram follow along.</text>
+  <rect x="34" y="190" width="692" height="310" fill="#19221e" stroke="#506052"/>
+  <path d="M34 238h692" stroke="#39483e"/>
+  <text x="58" y="219" fill="#b6ef67" font-family="monospace" font-size="9">01</text>
+  <text x="84" y="219" fill="#edf0e7" font-family="Arial,sans-serif" font-size="11" font-weight="700">LED resistor</text>
+  <text x="205" y="219" fill="#929f8e" font-family="monospace" font-size="9">02</text>
+  <text x="230" y="219" fill="#c2cbbc" font-family="Arial,sans-serif" font-size="11">Voltage divider</text>
+  <text x="371" y="219" fill="#929f8e" font-family="monospace" font-size="9">03</text>
+  <text x="396" y="219" fill="#c2cbbc" font-family="Arial,sans-serif" font-size="11">PWM signal</text>
+  <text x="61" y="276" fill="#b6ef67" font-family="monospace" font-size="9" letter-spacing="1">LED / 01</text>
+  <text x="61" y="307" fill="#edf0e7" font-family="Arial,sans-serif" font-size="18" font-weight="700">Choose a current-limiting resistor.</text>
+  <text x="61" y="330" fill="#aab4a6" font-family="Arial,sans-serif" font-size="11">Start with the supply, LED forward voltage, and a modest target current.</text>
+  <text x="61" y="366" fill="#929f8e" font-family="monospace" font-size="8" letter-spacing="1">SUPPLY VOLTAGE</text>
+  <text x="211" y="366" fill="#929f8e" font-family="monospace" font-size="8" letter-spacing="1">LED FORWARD VOLTAGE</text>
+  <text x="379" y="366" fill="#929f8e" font-family="monospace" font-size="8" letter-spacing="1">TARGET CURRENT</text>
+  <rect x="61" y="376" width="132" height="34" fill="#212b25" stroke="#506052"/>
+  <rect x="211" y="376" width="150" height="34" fill="#212b25" stroke="#506052"/>
+  <rect x="379" y="376" width="133" height="34" fill="#212b25" stroke="#506052"/>
+  <text x="75" y="398" fill="#edf0e7" font-family="monospace" font-size="11">5.0 V</text>
+  <text x="225" y="398" fill="#edf0e7" font-family="monospace" font-size="11">2.0 V</text>
+  <text x="393" y="398" fill="#edf0e7" font-family="monospace" font-size="11">10 mA</text>
+  <path d="M61 429h451" stroke="#39483e"/>
+  <text x="61" y="451" fill="#929f8e" font-family="monospace" font-size="7" letter-spacing="1">IDEAL RESISTANCE</text>
+  <text x="225" y="451" fill="#929f8e" font-family="monospace" font-size="7" letter-spacing="1">NEXT E12 VALUE</text>
+  <text x="379" y="451" fill="#929f8e" font-family="monospace" font-size="7" letter-spacing="1">AT THAT VALUE</text>
+  <text x="61" y="477" fill="#b6ef67" font-family="monospace" font-size="15">300 Ω</text>
+  <text x="225" y="477" fill="#b6ef67" font-family="monospace" font-size="15">330 Ω</text>
+  <text x="379" y="477" fill="#b6ef67" font-family="monospace" font-size="15">9.1 mA</text>
+  <text x="550" y="267" fill="#aab4a6" font-family="monospace" font-size="8" letter-spacing="1">WORKING MODEL</text>
+  <path d="M562 334h32m82 0h34v75H562v-75" fill="none" stroke="#81947c" stroke-width="2"/>
+  <path d="m594 334 7-9 9 18 9-18 9 18 9-18 8 9" fill="none" stroke="#d99a62" stroke-linejoin="round" stroke-width="3"/>
+  <path d="m710 351 18 18-18 18v-36Z" fill="#26352c" stroke="#b6d790" stroke-width="2"/>
+  <path d="m731 352 12-11m-8 20 15-3m-15 11 12 12" fill="none" stroke="#b6ef67" stroke-linecap="round" stroke-width="2"/>
+  <text x="642" y="312" fill="#aab4a6" font-family="monospace" font-size="8" text-anchor="middle">5 V SOURCE</text>
+  <text x="634" y="324" fill="#aab4a6" font-family="monospace" font-size="8" text-anchor="middle">330 Ω</text>
+  <text x="642" y="454" fill="#7e8d7e" font-family="monospace" font-size="7" text-anchor="middle">NO HARDWARE CONNECTED</text>
+</svg>

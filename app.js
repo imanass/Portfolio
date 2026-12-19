@@ -1,3 +1,37 @@
+const themeToggle = document.querySelector("#themeToggle");
+const themeIcon = document.querySelector("#themeIcon");
+const themeColor = document.querySelector('meta[name="theme-color"]');
+const themePreference = window.matchMedia("(prefers-color-scheme: dark)");
+let savedTheme = localStorage.getItem("aness-theme");
+
+function setTheme(theme, save = false) {
+    const isDark = theme === "dark";
+    document.documentElement.dataset.theme = theme;
+    themeToggle.setAttribute("aria-pressed", String(isDark));
+    themeToggle.setAttribute("aria-label", `Switch to ${isDark ? "light" : "dark"} theme`);
+    themeToggle.title = `Switch to ${isDark ? "light" : "dark"} theme`;
+    themeIcon.textContent = isDark ? "☀" : "☾";
+    themeColor.content = isDark ? "#111713" : "#f1f0e9";
+
+    if (save) {
+        savedTheme = theme;
+        localStorage.setItem("aness-theme", theme);
+    }
+}
+
+themeToggle.addEventListener("click", () => {
+    const nextTheme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+    setTheme(nextTheme, true);
+});
+
+themePreference.addEventListener("change", (event) => {
+    if (!savedTheme) {
+        setTheme(event.matches ? "dark" : "light");
+    }
+});
+
+setTheme(document.documentElement.dataset.theme);
+
 const slider = document.querySelector("#dutySlider");
 const toggle = document.querySelector("#ledToggle");
 const consolePanel = document.querySelector("#benchConsole");

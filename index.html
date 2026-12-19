@@ -10,6 +10,14 @@
     <meta property="og:type" content="website">
     <title>Aness Bgd — Electronics student</title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <script>
+        (() => {
+            const savedTheme = localStorage.getItem("aness-theme");
+            document.documentElement.dataset.theme = savedTheme === "light" || savedTheme === "dark"
+                ? savedTheme
+                : window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        })();
+    </script>
     <link rel="stylesheet" href="style.css">
     <script src="app.js" defer></script>
 </head>
@@ -22,6 +30,9 @@
             <a href="#work">Work</a>
             <a href="#about">About</a>
         </nav>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark theme" aria-pressed="false" title="Switch to dark theme">
+            <span id="themeIcon" aria-hidden="true">◐</span>
+        </button>
         <a class="header-cta" href="#contact">
             Say hi <span aria-hidden="true">↘</span>
         </a>
@@ -138,20 +149,35 @@
 
         <section class="work-section page-width" id="work" aria-labelledby="work-title">
             <div class="section-topline">
-                <p class="eyebrow"><span class="section-number">02</span> A HOBBY PROJECT</p>
-                <p class="section-index">ONE I’M PROUD TO SHOW</p>
+                <p class="eyebrow"><span class="section-number">02</span> THINGS I’VE MADE</p>
+                <p class="section-index">STUDY TOOL / SIDE PROJECT</p>
             </div>
             <div class="work-heading">
-                <h2 id="work-title">A little build<br><em>outside the lab.</em></h2>
+                <h2 id="work-title">A few builds<br><em>outside the lab.</em></h2>
                 <p>Electronics is what I study. Sometimes I make things with code just because I can.</p>
             </div>
+            <article class="project-card">
+                <a class="project-image" href="circuit-bench/" aria-label="Open Circuit Bench">
+                    <img src="assets/circuit-bench-preview.svg" alt="Illustrated preview of Circuit Bench showing an LED resistor estimate and circuit diagram." width="760" height="540">
+                    <span class="image-open" aria-hidden="true">OPEN CIRCUIT BENCH ↗</span>
+                </a>
+                <div class="project-details">
+                    <div class="project-meta"><span>01 / ELECTRONICS STUDY TOOL</span><span>HTML · CSS · JAVASCRIPT</span></div>
+                    <h3>Circuit<br>Bench</h3>
+                    <p>A browser-based study tool for LED resistor choices, voltage dividers and PWM. It’s educational math, not a simulator or physical build.</p>
+                    <div class="project-actions">
+                        <a class="button button-light" href="circuit-bench/">Explore the bench <span aria-hidden="true">↗</span></a>
+                        <a class="project-source" href="https://github.com/imanass/Circuit-Bench" target="_blank" rel="noopener noreferrer">See the source <span aria-hidden="true">↗</span></a>
+                    </div>
+                </div>
+            </article>
             <article class="project-card">
                 <a class="project-image" href="https://imanass.github.io/Video-Editor-Cost-Calculator/" target="_blank" rel="noopener noreferrer" aria-label="Open the Video Editing Cost Calculator">
                     <img src="assets/video-cost-calculator.png" alt="Screenshot of the working Video Editing Cost Calculator: project options, video length, and a live quote." width="1280" height="920">
                     <span class="image-open" aria-hidden="true">OPEN LIVE TOOL ↗</span>
                 </a>
                 <div class="project-details">
-                    <div class="project-meta"><span>01 / SIDE PROJECT</span><span>HTML · CSS · JAVASCRIPT</span></div>
+                    <div class="project-meta"><span>02 / SIDE PROJECT</span><span>HTML · CSS · JAVASCRIPT</span></div>
                     <h3>Video Editing<br>Cost Calculator</h3>
                     <p>A small web tool for exploring video editing costs. It’s a hobby project—not my field of study, just something I enjoyed building.</p>
                     <div class="project-actions">

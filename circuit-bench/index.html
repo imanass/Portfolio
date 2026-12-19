@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111713">
+    <meta name="description" content="An interactive electronics study tool for LED resistors, voltage dividers, and PWM.">
+    <title>Circuit Bench — small circuits, clear answers</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="#top" aria-label="Circuit Bench, home">
+            <span class="brand-mark" aria-hidden="true">
+                <svg viewBox="0 0 32 32" fill="none">
+                    <path d="M5 10h8l3 6h11M16 16l-3 6H5M24 7v6m-16 6v6" stroke="currentColor" stroke-width="2"/>
+                    <circle cx="5" cy="10" r="2" fill="currentColor"/>
+                    <circle cx="27" cy="16" r="2" fill="currentColor"/>
+                    <circle cx="5" cy="22" r="2" fill="currentColor"/>
+                </svg>
+            </span>
+            <span>CIRCUIT <b>BENCH</b></span>
+        </a>
+        <nav aria-label="Main navigation">
+            <a href="#tools">The tools</a>
+            <a href="#notes">Bench notes</a>
+        </nav>
+        <span class="header-status"><span aria-hidden="true"></span> BROWSER STUDY TOOL</span>
+    </header>
+
+    <main id="top">
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-copy">
+                <p class="eyebrow"><span>FIELD NOTES / 001</span> ELECTRONICS, MADE TANGIBLE</p>
+                <h1 id="hero-title">Small circuits.<br><em>Clear answers.</em></h1>
+                <p class="hero-description">A tiny interactive workbench for the questions that come up before you reach for a breadboard.</p>
+                <a class="hero-link" href="#tools">Pick a tool <span aria-hidden="true">↓</span></a>
+            </div>
+            <div class="hero-graphic" aria-label="Illustration of a small circuit waveform">
+                <div class="graphic-topline"><span>BENCH / A-01</span><span>3.3V — 5V</span></div>
+                <svg class="hero-wave" viewBox="0 0 500 190" role="img" aria-labelledby="wave-title wave-description">
+                    <title id="wave-title">A pulse waveform</title>
+                    <desc id="wave-description">A simplified square wave rising and falling across a grid.</desc>
+                    <path class="grid-lines" d="M0 30H500M0 75H500M0 120H500M0 165H500M50 0V190M150 0V190M250 0V190M350 0V190M450 0V190"/>
+                    <path class="wave-line" d="M0 145H52V48H151V145H251V48H350V145H450V48H500"/>
+                    <circle class="wave-point" cx="151" cy="145" r="5"/>
+                    <circle class="wave-point" cx="350" cy="48" r="5"/>
+                </svg>
+                <div class="graphic-caption"><span>INPUT / QUESTION</span><span>OUTPUT / UNDERSTANDING</span></div>
+            </div>
+        </section>
+
+        <section class="tool-section" id="tools" aria-labelledby="tools-title">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow"><span>01</span> PICK A STARTING POINT</p>
+                    <h2 id="tools-title">On the bench</h2>
+                </div>
+                <p>Change a value. The numbers and diagram follow along.</p>
+            </div>
+
+            <div class="workbench">
+                <div class="tool-column">
+                    <div class="tool-tabs" role="tablist" aria-label="Electronics calculators">
+                        <button class="tool-tab" id="tab-led" type="button" role="tab" aria-selected="true" aria-controls="panel-led">01 <span>LED resistor</span></button>
+                        <button class="tool-tab" id="tab-divider" type="button" role="tab" aria-selected="false" aria-controls="panel-divider" tabindex="-1">02 <span>Voltage divider</span></button>
+                        <button class="tool-tab" id="tab-pwm" type="button" role="tab" aria-selected="false" aria-controls="panel-pwm" tabindex="-1">03 <span>PWM signal</span></button>
+                    </div>
+
+                    <section class="tool-panel" id="panel-led" role="tabpanel" aria-labelledby="tab-led" tabindex="0">
+                        <div class="panel-heading">
+                            <span class="panel-index">LED / 01</span>
+                            <h3>Choose a current-limiting resistor.</h3>
+                            <p>Start with the supply, LED forward voltage, and a modest target current.</p>
+                        </div>
+                        <div class="input-grid">
+                            <label class="field">
+                                <span>Supply voltage</span>
+                                <span class="input-wrap"><input id="ledSupply" type="number" min="0.1" max="60" step="0.1" value="5" inputmode="decimal"><b>V</b></span>
+                            </label>
+                            <label class="field">
+                                <span>LED forward voltage</span>
+                                <span class="input-wrap"><input id="ledForward" type="number" min="0.1" max="59.9" step="0.1" value="2" inputmode="decimal"><b>V</b></span>
+                            </label>
+                            <label class="field">
+                                <span>Target current</span>
+                                <span class="input-wrap"><input id="ledCurrent" type="number" min="0.1" max="1000" step="0.5" value="10" inputmode="decimal"><b>mA</b></span>
+                            </label>
+                        </div>
+                        <div class="result-strip" aria-live="polite">
+                            <div><span>IDEAL RESISTANCE</span><strong id="idealResistance">300 Ω</strong></div>
+                            <div><span>NEXT E12 VALUE</span><strong id="standardResistance">330 Ω</strong></div>
+                            <div><span>AT THAT VALUE</span><strong id="ledActualCurrent">9.1 mA</strong></div>
+                        </div>
+                        <p class="validation-message" id="ledMessage" role="status"></p>
+                    </section>
+
+                    <section class="tool-panel" id="panel-divider" role="tabpanel" aria-labelledby="tab-divider" tabindex="0" hidden>
+                        <div class="panel-heading">
+                            <span class="panel-index">DIVIDER / 02</span>
+                            <h3>Split a voltage with two resistors.</h3>
+                            <p>Set an input and resistor pair to see the unloaded output and divider current.</p>
+                        </div>
+                        <div class="input-grid">
+                            <label class="field">
+                                <span>Input voltage</span>
+                                <span class="input-wrap"><input id="dividerSupply" type="number" min="0.1" max="1000" step="0.1" value="12" inputmode="decimal"><b>V</b></span>
+                            </label>
+                            <label class="field">
+                                <span>R₁ · upper resistor</span>
+                                <span class="input-wrap"><input id="dividerR1" type="number" min="1" max="10000000" step="100" value="10000" inputmode="decimal"><b>Ω</b></span>
+                            </label>
+                            <label class="field">
+                                <span>R₂ · lower resistor</span>
+                                <span class="input-wrap"><input id="dividerR2" type="number" min="1" max="10000000" step="100" value="10000" inputmode="decimal"><b>Ω</b></span>
+                            </label>
+                        </div>
+                        <div class="result-strip result-strip-two" aria-live="polite">
+                            <div><span>UNLOADED OUTPUT</span><strong id="dividerOutput">6.00 V</strong></div>
+                            <div><span>DIVIDER CURRENT</span><strong id="dividerCurrent">0.60 mA</strong></div>
+                        </div>
+                        <p class="validation-message" id="dividerMessage" role="status"></p>
+                    </section>
+
+                    <section class="tool-panel" id="panel-pwm" role="tabpanel" aria-labelledby="tab-pwm" tabindex="0" hidden>
+                        <div class="panel-heading">
+                            <span class="panel-index">PWM / 03</span>
+                            <h3>Turn duty cycle into a signal.</h3>
+                            <p>Explore an ideal pulse train. Average voltage is not the same as a steady analog output.</p>
+                        </div>
+                        <div class="input-grid input-grid-pwm">
+                            <label class="field">
+                                <span>Supply voltage</span>
+                                <span class="input-wrap"><input id="pwmSupply" type="number" min="0.1" max="60" step="0.1" value="5" inputmode="decimal"><b>V</b></span>
+                            </label>
+                            <label class="field">
+                                <span>Frequency</span>
+                                <span class="input-wrap"><input id="pwmFrequency" type="number" min="1" max="1000000" step="1" value="500" inputmode="numeric"><b>Hz</b></span>
+                            </label>
+                        </div>
+                        <label class="range-field" for="pwmDuty">
+                            <span>DUTY CYCLE <output id="pwmDutyValue" for="pwmDuty">50%</output></span>
+                            <input id="pwmDuty" type="range" min="0" max="100" step="1" value="50">
+                            <span class="range-ends"><span>0%</span><span>100%</span></span>
+                        </label>
+                        <div class="wave-panel">
+                            <svg viewBox="0 0 360 100" role="img" aria-labelledby="pwmWaveTitle pwmWaveDesc">
+                                <title id="pwmWaveTitle">PWM waveform</title>
+                                <desc id="pwmWaveDesc">A live display of four PWM cycles.</desc>
+                                <path class="wave-grid" d="M0 25H360M0 75H360M90 0V100M180 0V100M270 0V100"/>
+                                <path class="pwm-wave" id="pwmWave" d="M0 75V25H45V75H90V25H135V75H180V25H225V75H270V25H315V75H360"/>
+                            </svg>
+                            <div class="wave-readout"><span id="pwmTiming">PERIOD 2.00 ms / ON 1.00 ms</span><strong id="pwmAverage">2.50 V average</strong></div>
+                        </div>
+                        <p class="validation-message" id="pwmMessage" role="status"></p>
+                    </section>
+                </div>
+
+                <aside class="bench-aside">
+                    <div class="aside-topline"><span>WORKING MODEL</span><span class="live-status"><i></i> UPDATING</span></div>
+                    <svg class="circuit-diagram" data-diagram="led" viewBox="0 0 360 240" role="img" aria-labelledby="circuit-title circuit-description">
+                        <title id="circuit-title">LED and resistor circuit</title>
+                        <desc id="circuit-description">A voltage source feeds a resistor and LED connected to ground.</desc>
+                        <path class="circuit-wire" d="M72 65H122M200 65H274V178H72V65"/>
+                        <path class="circuit-resistor" d="m122 65 8-12 11 24 11-24 11 24 11-24 8 12"/>
+                        <path class="circuit-led" id="diagramLed" d="M274 89 298 113 274 137V89Z"/>
+                        <path class="circuit-ground" d="M72 178v16m-17 0h34m-27 8h20m-14 8h8"/>
+                        <circle class="source-circle" cx="72" cy="65" r="18"/>
+                        <path class="source-mark" d="M67 58v14m-5-7h10m9-7v14"/>
+                        <path class="led-glow" id="ledGlow" d="m298 92 14-14m-9 24 19-4m-19 14 14 14"/>
+                        <text class="diagram-label" x="72" y="35" text-anchor="middle" id="diagramSupplyLabel">5 V SOURCE</text>
+                        <text class="diagram-label" x="160" y="42" text-anchor="middle" id="diagramResistorLabel">330 Ω</text>
+                        <text class="diagram-label" x="287" y="160" text-anchor="middle">LED</text>
+                        <text class="diagram-caption" x="180" y="226" text-anchor="middle" id="diagramCaption">A SIMPLE SERIES CIRCUIT</text>
+                    </svg>
+                    <svg class="circuit-diagram" data-diagram="divider" viewBox="0 0 360 240" role="img" aria-labelledby="divider-title divider-description" hidden>
+                        <title id="divider-title">Voltage divider circuit</title>
+                        <desc id="divider-description">Two series resistors share an input voltage, with the output taken between them.</desc>
+                        <path class="circuit-wire" d="M75 58H176V86M176 130V158M176 158H276M75 76V158H176"/>
+                        <path class="circuit-resistor" d="m176 86 12 7-24 9 24 9-24 9 24 8-12 2"/>
+                        <path class="circuit-resistor" d="m176 130 12 7-24 9 24 9-24 9 24 8-12 2"/>
+                        <path class="circuit-ground" d="M75 158v18m-17 0h34m-27 8h20m-14 8h8"/>
+                        <circle class="source-circle" cx="75" cy="58" r="18"/>
+                        <path class="source-mark" d="M70 51v14m-5-7h10m9-7v14"/>
+                        <circle cx="176" cy="158" r="4" fill="#b6ef67"/>
+                        <text class="diagram-label" x="75" y="28" text-anchor="middle" id="dividerSupplyLabel">12 V INPUT</text>
+                        <text class="diagram-label" x="216" y="105" text-anchor="middle" id="dividerR1Label">R₁ / 10 kΩ</text>
+                        <text class="diagram-label" x="216" y="150" text-anchor="middle" id="dividerR2Label">R₂ / 10 kΩ</text>
+                        <text class="diagram-label" x="281" y="151" text-anchor="middle">V OUT</text>
+                        <text class="diagram-caption" x="180" y="226" text-anchor="middle">TWO RESISTORS / ONE TAP</text>
+                    </svg>
+                    <svg class="circuit-diagram" data-diagram="pwm" viewBox="0 0 360 240" role="img" aria-labelledby="signal-title signal-description" hidden>
+                        <title id="signal-title">PWM signal path</title>
+                        <desc id="signal-description">An ideal square wave alternates between low and high voltage over time.</desc>
+                        <path class="circuit-wire" d="M58 67H120M240 67H302V165H58V84"/>
+                        <rect x="120" y="48" width="120" height="74" rx="4" fill="#26352c" stroke="#81947c" stroke-width="2"/>
+                        <path class="circuit-led" d="M286 92 309 115 286 138V92Z"/>
+                        <path class="pwm-wave" d="M135 100V70H155V100H175V70H195V100H215V70H228"/>
+                        <circle class="source-circle" cx="58" cy="67" r="18"/>
+                        <path class="source-mark" d="M53 60v14m-5-7h10m9-7v14"/>
+                        <path class="circuit-ground" d="M58 165v17m-17 0h34m-27 8h20m-14 8h8"/>
+                        <text class="diagram-label" x="58" y="36" text-anchor="middle">SUPPLY</text>
+                        <text class="diagram-label" x="180" y="143" text-anchor="middle">PWM OUTPUT</text>
+                        <text class="diagram-label" x="300" y="160" text-anchor="middle">LOAD</text>
+                        <text class="diagram-caption" x="180" y="226" text-anchor="middle">DUTY CYCLE / FREQUENCY</text>
+                    </svg>
+                    <div class="aside-note">
+                        <span class="note-mark" aria-hidden="true">↳</span>
+                        <p id="asideDescription">An idealized LED circuit. Check the LED datasheet and resistor power rating before building.</p>
+                    </div>
+                    <div class="aside-footer"><span>NO HARDWARE CONNECTED</span><span>LEARN BY TUNING</span></div>
+                </aside>
+            </div>
+        </section>
+
+        <section class="notes-section" id="notes" aria-labelledby="notes-title">
+            <p class="eyebrow"><span>02</span> BEFORE YOU BUILD</p>
+            <div class="notes-grid">
+                <h2 id="notes-title">A note from<br><em>the bench.</em></h2>
+                <div>
+                    <p>This page is a set of small calculators, not a circuit simulator. It uses simplified equations so you can explore how the numbers relate.</p>
+                    <p>Real components have tolerances and limits. Check datasheets, account for loads and power dissipation, and follow safe lab practice before wiring a circuit.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="brand" href="#top">CIRCUIT <b>BENCH</b></a>
+        <p>Made for learning. Still on the bench.</p>
+        <a href="https://github.com/imanass/Circuit-Bench" target="_blank" rel="noopener noreferrer">VIEW SOURCE <span aria-hidden="true">↗</span></a>
+    </footer>
+</body>
+</html>
