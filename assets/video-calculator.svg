@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" fill="none">
+  <rect width="1200" height="780" fill="#edb59a"/>
+  <circle cx="102" cy="112" r="205" fill="#f3c6ae"/>
+  <path d="M0 620c212-94 321 12 510-52s350-204 690-91v303H0V620Z" fill="#e69f83"/>
+  <rect x="68" y="58" width="1064" height="664" rx="8" fill="#f7f3e9"/>
+  <text x="112" y="116" fill="#6a564f" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="3">VIDEO EDITING / COST CALCULATOR</text>
+  <text x="112" y="224" fill="#292923" font-family="Arial,sans-serif" font-size="62" font-weight="700" letter-spacing="-3">Make the</text>
+  <text x="112" y="287" fill="#292923" font-family="Arial,sans-serif" font-size="62" font-weight="700" letter-spacing="-3">estimate feel</text>
+  <text x="112" y="350" fill="#a5533c" font-family="Arial,sans-serif" font-size="62" font-weight="700" letter-spacing="-3">less like a guess.</text>
+  <text x="116" y="399" fill="#716b61" font-family="Arial,sans-serif" font-size="15">Tune the quote to the work and the timeline.</text>
+  <path d="M117 457h330" stroke="#d7d0c3" stroke-width="2"/>
+  <text x="117" y="494" fill="#6f746a" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2">PROJECT LENGTH</text>
+  <rect x="117" y="518" width="326" height="5" rx="2.5" fill="#d2cabe"/>
+  <rect x="117" y="518" width="196" height="5" rx="2.5" fill="#c26b4e"/>
+  <circle cx="313" cy="521" r="10" fill="#c26b4e"/>
+  <text x="117" y="565" fill="#6f746a" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2">DELIVERY SPEED</text>
+  <rect x="117" y="582" width="90" height="35" rx="3" fill="#ebe5da"/>
+  <text x="162" y="604" fill="#58574f" font-family="Arial,sans-serif" font-size="11" text-anchor="middle">5–7 days</text>
+  <rect x="218" y="582" width="93" height="35" rx="3" fill="#282d27"/>
+  <text x="264" y="604" fill="#f7f3e9" font-family="Arial,sans-serif" font-size="11" text-anchor="middle">2–3 days</text>
+  <rect x="322" y="582" width="95" height="35" rx="3" fill="#ebe5da"/>
+  <text x="369" y="604" fill="#58574f" font-family="Arial,sans-serif" font-size="11" text-anchor="middle">24 hours</text>
+  <rect x="574" y="150" width="500" height="486" rx="5" fill="#302b28"/>
+  <text x="619" y="207" fill="#c9bfb1" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2">YOUR PROJECT ESTIMATE</text>
+  <path d="M619 235h411" stroke="#514943" stroke-width="2"/>
+  <text x="619" y="288" fill="#e8e2d6" font-family="Arial,sans-serif" font-size="13">PROJECT TYPE</text>
+  <rect x="619" y="307" width="411" height="45" rx="3" fill="#413a35"/>
+  <circle cx="644" cy="329" r="6" fill="#d0fb72"/>
+  <text x="664" y="334" fill="#fff" font-family="Arial,sans-serif" font-size="14">Choose the kind of edit</text>
+  <text x="619" y="393" fill="#e8e2d6" font-family="Arial,sans-serif" font-size="13">EDITOR EXPERIENCE</text>
+  <rect x="619" y="411" width="411" height="45" rx="3" fill="#413a35"/>
+  <circle cx="644" cy="433" r="6" fill="#d0fb72"/>
+  <text x="664" y="438" fill="#fff" font-family="Arial,sans-serif" font-size="14">Set the experience level</text>
+  <text x="619" y="496" fill="#e8e2d6" font-family="Arial,sans-serif" font-size="13">ESTIMATED RANGE</text>
+  <text x="619" y="548" fill="#d0fb72" font-family="Arial,sans-serif" font-size="34" font-weight="700">A clearer quote.</text>
+  <path d="M619 575h411" stroke="#514943" stroke-width="2"/>
+  <text x="619" y="606" fill="#b9afa2" font-family="Arial,sans-serif" font-size="11">Copy a summary to share with your client.</text>
+</svg>
