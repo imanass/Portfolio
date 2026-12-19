@@ -1,10 +1,7 @@
-const documentRoot = document.documentElement;
 const slider = document.querySelector("#dutySlider");
 const toggle = document.querySelector("#ledToggle");
 const consolePanel = document.querySelector("#benchConsole");
 const waveform = document.querySelector("#scopeWave");
-
-documentRoot.classList.add("js");
 
 function updateCircuit() {
     const duty = Number(slider.value);
@@ -71,19 +68,3 @@ window.addEventListener("scroll", () => {
 }, { passive: true });
 
 updateScrollProgress();
-
-const revealElements = document.querySelectorAll(".reveal");
-if ("IntersectionObserver" in window) {
-    const revealObserver = new IntersectionObserver((entries, observer) => {
-        for (const entry of entries) {
-            if (entry.isIntersecting) {
-                entry.target.classList.add("is-visible");
-                observer.unobserve(entry.target);
-            }
-        }
-    }, { threshold: 0.15 });
-
-    revealElements.forEach((element) => revealObserver.observe(element));
-} else {
-    revealElements.forEach((element) => element.classList.add("is-visible"));
-}

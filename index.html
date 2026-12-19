@@ -75,31 +75,31 @@
                             <svg class="circuit-svg" viewBox="0 0 760 320" role="img" aria-labelledby="circuitTitle circuitDescription">
                                 <title id="circuitTitle">Simulated microcontroller LED circuit</title>
                                 <desc id="circuitDescription">A simulated PWM output drives a resistor and LED before returning to ground.</desc>
-                                <path class="circuit-trace trace-main" d="M410 159H493M585 159H666V244H350V224"/>
-                                <path class="circuit-current" id="currentTrace" d="M410 159H493M585 159H666V244H350V224"/>
-                                <rect class="chip-body" x="223" y="95" width="187" height="129" rx="8"/>
-                                <rect class="chip-inset" x="238" y="110" width="157" height="99" rx="4"/>
-                                <text class="chip-overline" x="316" y="139" text-anchor="middle">MICROCONTROLLER</text>
-                                <text class="chip-label" x="316" y="170" text-anchor="middle">PWM OUT</text>
-                                <text class="chip-pin" x="428" y="163">D5</text>
-                                <text class="chip-pin" x="350" y="216" text-anchor="middle">GND</text>
-                                <path class="pin-line" d="M410 151h15M350 224v20"/>
-                                <path class="resistor" d="m493 159 10-13 12 26 12-26 12 26 12-26 11 13"/>
-                                <text class="component-note" x="528" y="121" text-anchor="middle">220Ω</text>
-                                <path class="led-stem" d="M585 159h12M609 159h16M625 159v31"/>
-                                <path class="led-shape" d="M597 137 620 159 597 181v-44Z"/>
-                                <path class="led-glow" d="M635 132l15-15M643 151l20-4M632 126l-3-18"/>
-                                <circle class="test-point" cx="666" cy="159" r="6"/>
+                                <path class="circuit-trace trace-main" fill="none" stroke="#536b58" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M410 159H493M585 159H666V244H350V224"/>
+                                <path class="circuit-current" fill="none" stroke="#b6ef67" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 14" d="M410 159H493M585 159H666V244H350V224"/>
+                                <rect class="chip-body" x="223" y="95" width="187" height="129" rx="8" fill="#314238" stroke="#81947c" stroke-width="2"/>
+                                <rect class="chip-inset" x="238" y="110" width="157" height="99" rx="4" fill="#26352c" stroke="#566a55"/>
+                                <text class="chip-overline" x="316" y="139" text-anchor="middle" fill="#91a28a" font-family="monospace" font-size="11">MICROCONTROLLER</text>
+                                <text class="chip-label" x="316" y="170" text-anchor="middle" fill="#e4edda" font-family="monospace" font-size="16" font-weight="700">PWM OUT</text>
+                                <text class="chip-pin" x="428" y="163" fill="#91a28a" font-family="monospace" font-size="11">D5</text>
+                                <text class="chip-pin" x="350" y="216" text-anchor="middle" fill="#91a28a" font-family="monospace" font-size="11">GND</text>
+                                <path class="pin-line" fill="none" stroke="#a0b394" stroke-width="3" d="M410 151h15M350 224v20"/>
+                                <path class="resistor" fill="none" stroke="#db9a61" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="m493 159 10-13 12 26 12-26 12 26 12-26 11 13"/>
+                                <text class="component-note" x="528" y="121" text-anchor="middle" fill="#d7ad84" font-family="monospace" font-size="11">220Ω</text>
+                                <path class="led-stem" fill="none" stroke="#a4b39b" stroke-width="3" d="M585 159h12M609 159h16M625 159v31"/>
+                                <path class="led-shape" fill="#536d50" stroke="#c1d0b1" stroke-width="2" d="M597 137 620 159 597 181v-44Z"/>
+                                <path class="led-glow" fill="none" stroke="#536d50" stroke-width="2" d="M635 132l15-15M643 151l20-4M632 126l-3-18"/>
+                                <circle class="test-point" cx="666" cy="159" r="6" fill="#db9a61" stroke="#25332a" stroke-width="3"/>
                                 <text class="wire-label" x="643" y="136">LED</text>
-                                <path class="ground-symbol" d="M338 267h24m-20 7h16m-12 7h8"/>
-                                <text class="wire-label" x="350" y="304" text-anchor="middle">GND</text>
+                                <path class="ground-symbol" fill="none" stroke="#a4b39b" stroke-width="2" stroke-linecap="round" d="M338 267h24m-20 7h16m-12 7h8"/>
+                                <text class="wire-label" x="350" y="304" text-anchor="middle" fill="#c5d0bc" font-family="monospace" font-size="10">GND</text>
                             </svg>
                             <div class="scope-panel">
                                 <div class="scope-heading"><span>OUTPUT SIGNAL</span><output id="scopeDuty">68% DUTY</output></div>
                                 <svg class="scope-svg" viewBox="0 0 480 96" role="img" aria-label="Live pulse-width modulation waveform">
-                                    <path class="scope-grid" d="M0 24H480M0 48H480M0 72H480M60 0V96M120 0V96M180 0V96M240 0V96M300 0V96M360 0V96M420 0V96"/>
-                                    <path class="scope-wave" id="scopeWave" d="M0 76H25V20H110V76H145V20H230V76H265V20H350V76H385V20H470"/>
-                                    <path class="scope-baseline" d="M0 76H480"/>
+                                    <path class="scope-grid" fill="none" stroke="#3a493d" d="M0 24H480M0 48H480M0 72H480M60 0V96M120 0V96M180 0V96M240 0V96M300 0V96M360 0V96M420 0V96"/>
+                                    <path class="scope-wave" id="scopeWave" fill="none" stroke="#b6ef67" stroke-width="3" stroke-linejoin="round" d="M0 76H25V20H110V76H145V20H230V76H265V20H350V76H385V20H470"/>
+                                    <path class="scope-baseline" fill="none" stroke="#6c8265" stroke-dasharray="3 6" d="M0 76H480"/>
                                 </svg>
                             </div>
                         </div>
@@ -145,9 +145,9 @@
                 <h2 id="work-title">A little build<br><em>outside the lab.</em></h2>
                 <p>Electronics is what I study. Sometimes I make things with code just because I can.</p>
             </div>
-            <article class="project-card reveal">
+            <article class="project-card">
                 <a class="project-image" href="https://imanass.github.io/Video-Editor-Cost-Calculator/" target="_blank" rel="noopener noreferrer" aria-label="Open the Video Editing Cost Calculator">
-                    <img src="assets/video-cost-calculator.png" alt="Screenshot of the working Video Editing Cost Calculator: project options, video length, and a live quote." loading="lazy" width="1280" height="920">
+                    <img src="assets/video-cost-calculator.png" alt="Screenshot of the working Video Editing Cost Calculator: project options, video length, and a live quote." width="1280" height="920">
                     <span class="image-open" aria-hidden="true">OPEN LIVE TOOL ↗</span>
                 </a>
                 <div class="project-details">
